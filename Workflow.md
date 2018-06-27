@@ -2,6 +2,8 @@ There will be two repositories:
 * `origin`: Where the chrome source is maintained by google (we never push to this, only pull)
 * `devrepo`: Where our development takes place 
 
+The goal is to only keep files modified in the development process in `devrepo` (current repository), while base code stays at the origin. This makes for a small size devrepo, albeit with many delicate provisions and commit rules that will be provided in the following. 
+ 
 In general these repositories will be created beforehand. The only requirement is that `devrepo` only have a `dev` branch at its base with other branches off dev as necessary, and that both `origin` and `devrepo` be introduced to the local work tree as remotes via:
 
 ```bash
@@ -13,7 +15,7 @@ git checkout -b dev devrepo/dev #only for the first time when no branch dev is s
 # Development Workflow:
 
 1. Pull in development code from `devrepo` into `master` local branch (and merge)
-2. Pull in base code from `origin` repo into `master` local branch (and merge)
+2. *Optional:* Pull in base code from `origin` repo into `master` local branch (and merge)
 3. Develop on `master` branch of local work tree
 4. Rebase/Cherry pick commits made onto a `dev` branch of local tree
 5. Push work from a `dev` branch to `devrepo`

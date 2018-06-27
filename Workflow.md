@@ -1,13 +1,15 @@
 There will be two repositories: 
-origin
-devrepo
+* `origin`: Where the chrome source is maintained by google (we never push to this, only pull)
+* `devrepo`: Where our development takes place 
 
-In general these will be created beforehand. The only requirement is that the devrepo only have a dev branch and that both be introduced to the local work tree as remotes via:
+In general these repositories will be created beforehand. The only requirement is that `devrepo` only have a `dev` branch at its base with other branches off dev as necessary, and that both `origin` and `devrepo` be introduced to the local work tree as remotes via:
+
 ```bash
 git remote add origin https://origin_url
 git remote add devrepo http://devrepo_url #for development
 git checkout -b dev devrepo/dev #only for the first time when no branch dev is setup in local working tree
 ```
+
 # Development Workflow:
 
 1. Pull in development code from `devrepo` into `master` local branch (and merge)

@@ -9,6 +9,7 @@ In general these repositories will be created beforehand. The only requirement i
 ```bash
 git remote add origin https://origin_url
 git remote add devrepo http://devrepo_url #for development
+git fetch devrepo
 git checkout -b dev devrepo/dev #only for the first time when no branch dev is setup in local working tree
 ```
 Next you set up the appropriate git hooks that help enforcing the workflow. The git hooks may be cloned into your `.git/hooks/` folder from [this repo](https://github.com/azharivs/separate-repo-workflow). Then add symbolic links `post-commit` and `post-merge` that point to the appropriate cloned scripts:

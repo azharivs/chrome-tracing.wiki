@@ -4,5 +4,6 @@ To do this, you can click Help -> Install new software, then click ‘Add’ nex
 
 Also you have to enable vtid in lttng so that it works with XML views:
 
-lttng add-context -k -t tid -c CHANNEL_NAME
-lttng add-context -u -t vtid -c CHANNEL_NAME
+```lttng add-context -k -t tid -c CHANNEL_NAME```
+
+```lttng add-context -u -t vtid -c CHANNEL_NAME```

@@ -1,4 +1,4 @@
-To discover chorme bugs, we need to trace it continousely for a long time with several executions of user action. To do this, we need to have an automated and online mechanism to detect performance issues in runtime so that we can trace that period of time with LTTng. For this demo, we will collect JSON and CTF traces of navigation as follows:
+To discover chorme bugs, we need to trace it continuousely for a long time with several executions of user action. To do this, we need to have an automated and online mechanism to detect performance issues in run time so that we can trace that period of time with LTTng. For this demo, we will collect JSON and CTF traces of navigation as follows:
 
 1- Create a snapshot LTTng session (use 'snapshot_trace.txt')
 
